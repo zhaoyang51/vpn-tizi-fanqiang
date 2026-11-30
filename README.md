@@ -89,9 +89,7 @@
 >
 > 有时候会出现 人机验证无法通过的问题，可以**修改人机验证方式**
 >
-> 👉 **[🌐 赔钱机场国内直连注册入口（免翻墙直达）](https://dash.pqjc.site/register?code=xVMyINhY&cover=sfw)**  
->
-> 
+> 👉 **[🌐 赔钱机场国内直连注册入口（免翻墙直达）](https://dash.pqjc.site/register?code=xVMyINhY&cover=sfw)** 
 >
 > 👉 **[🚀 赔钱机场官方注册入口（备用通道/量大便宜）](https://xn--mes358aby2apfg.com/register?code=xVMyINhY&cover=sfw)**
 
@@ -112,7 +110,7 @@
    - ⚠️ **价格提示**：由于真实家宽带宽成本较高，其**不限时流量套餐价格偏贵**。如果只是日常 AI 交互、科学上网或轻量需求，建议优先选择第一款 **西游云**；只有确定需要**固定住宅 IP 养号或运营店铺**时，再按需选择苏菲家宽。
 
 > [!TIP]
-> 👉 **[🏠 苏菲家宽官方注册入口](https://www.sufe.pro/r/sufei-jiakuan)**  
+> 👉 **[🏠 苏菲家宽官网](https://www.sufe.pro/r/sufei-jiakuan)**  ↩
 > 👉 **[📋 苏菲家宽套餐价格详情页](https://www.sufe.pro/plans?code=sufei-jiakuan)**  
 >
 > 🎁 **专属福利**：首单享 **8.8 折**
@@ -139,4 +137,4 @@
 
 ---
 
-> 🕒 **节点链路状态检测（自动更新）**：`2026-11-30 19:41:00` — 专线运行正常 | 9 折优惠码：`xiyou.me`
+> 🕒 **节点链路状态检测（自动更新）**：`2026-11-30 19:44:35` — 专线运行正常 | 9 折优惠码：`xiyou.me`
