@@ -2,8 +2,9 @@ name: Auto Refresh Repository
 
 on:
   schedule:
-    # Beijing Time 08:00 - 11:30 (UTC 00:00 - 03:30): every 30 minutes
-    - cron: '0,30 0-3 * * *'
+    # Beijing Time 08:00 - 11:30 (UTC 00:00 - 03:30): every 10 minutes
+    - cron: '*/10 0-2 * * *'
+    - cron: '0-30/10 3 * * *'
     # Beijing Time 11:35 - 11:55 (UTC 03:35 - 03:55): every 5 minutes
     - cron: '35-55/5 3 * * *'
     # Beijing Time 12:00 - 00:55 (UTC 04:00 - 16:55): every 5 minutes
