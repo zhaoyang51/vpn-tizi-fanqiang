@@ -130,6 +130,16 @@
 
 ---
 
+## Star History
+
+<a href="https://www.star-history.com/?repos=zhaoyang51%2Fvpn-tizi-fanqiang&type=timeline&legend=bottom-right">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=zhaoyang51/vpn-tizi-fanqiang&type=timeline&theme=dark&legend=bottom-right" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=zhaoyang51/vpn-tizi-fanqiang&type=timeline&legend=bottom-right" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=zhaoyang51/vpn-tizi-fanqiang&type=timeline&legend=bottom-right" />
+ </picture>
+</a>
+
 ---
 
 ## 📄 免责声明
@@ -138,4 +148,4 @@
 
 ---
 
-> 🕒 **节点链路状态检测（自动更新）**：`2026-12-04 17:45:03` — 专线运行正常 | 9 折优惠码：`xiyou.me`
+> 🕒 **节点链路状态检测（自动更新）**：`2026-12-04 17:49:19` — 专线运行正常 | 9 折优惠码：`xiyou.me`
