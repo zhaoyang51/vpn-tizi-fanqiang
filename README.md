@@ -1,4 +1,4 @@
-# 🚀 2026 稳定VPN梯子翻墙与科学上网推荐 | 原生纯净节点评测
+# 🚀 2027 稳定VPN梯子翻墙与科学上网推荐 | 原生纯净节点评测
 
 [![Awesome](https://awesome.re/badge.svg)](https://github.com)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -174,4 +174,4 @@
 
 ---
 
-> 🕒 **节点链路状态检测（自动更新）**：`2027-01-01 13:25:03` — 专线运行正常 | 9 折优惠码：`xiyou.me`
+> 🕒 **节点链路状态检测（自动更新）**：`2027-01-01 13:25:55` — 专线运行正常 | 9 折优惠码：`xiyou.me`
